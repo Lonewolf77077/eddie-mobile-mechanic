@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eddie Mobile Mechanic | Professional Mobile Car Repair in London</title>
+<meta name="description" content="Eddie Mobile Mechanic - Professional mobile car repair service in London. We come to you for servicing, MOT repairs, brakes, clutch, diagnostics and more. Rated 4.9/5 from 232+ customers." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+
+<style>
+  /* ===== RESET & VARIABLES ===== */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  :root {
+    --dark-blue: #0F2B4B;
+    --dark-blue-light: #1A3F66;
+    --orange: #E8751A;
+    --orange-light: #F5A142;
+    --orange-glow: rgba(232, 117, 26, 0.25);
+    --white: #FFFFFF;
+    --off-white: #F8F9FA;
+    --gray-100: #F1F3F5;
+    --gray-200: #E9ECEF;
+    --gray-400: #ADB5BD;
+    --gray-600: #6C757D;
+    --gray-800: #343A40;
+    --shadow-sm: 0 2px 8px rgba(15, 43, 75, 0.06);
+    --shadow-md: 0 8px 30px rgba(15, 43, 75, 0.10);
+    --shadow-lg: 0 20px 60px rgba(15, 43, 75, 0.14);
+    --radius: 12px;
+    --radius-lg: 20px;
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--gray-800);
+    background: var(--white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  ul { list-style: none; }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  section { padding: 100px 0; }
+
+  /* ===== TYPOGRAPHY ===== */
+  .tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--orange);
+    background: rgba(232, 117, 26, 0.08);
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--dark-blue);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    font-size: 1.1rem;
+    color: var(--gray-600);
+    max-width: 580px;
+    margin-bottom: 48px;
+  }
+
+  .center { text-align: center; margin-left: auto; margin-right: auto; }
+
+  /* ===== BUTTONS ===== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+    text-decoration: none;
+  }
+
+  .btn-primary {
+    background: var(--orange);
+    color: var(--white);
+    box-shadow: 0 4px 16px rgba(232, 117, 26, 0.3);
+  }
+  .btn-primary:hover {
+    background: #d1650f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(232, 117, 26, 0.4);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+  }
+  .btn-outline:hover {
+    background: var(--white);
+    color: var(--dark-blue);
+    border-color: var(--white);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline-dark {
+    background: transparent;
+    color: var(--dark-blue);
+    border: 2px solid var(--gray-200);
+  }
+  .btn-outline-dark:hover {
+    background: var(--dark-blue);
+    color: var(--white);
+    border-color: var(--dark-blue);
+    transform: translateY(-2px);
+  }
+
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  .btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-2px);
+  }
+
+  /* ===== HEADER ===== */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(15, 43, 75, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    transition: var(--transition);
+  }
+
+  .nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+  }
+  .logo span { color: var(--orange); }
+
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--orange);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--white);
+    flex-shrink: 0;
+  }
+
+  nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  nav a {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: var(--transition);
+    position: relative;
+  }
+  nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--orange);
+    transition: var(--transition);
+  }
+  nav a:hover {
+    color: var(--white);
+  }
+  nav a:hover::after { width: 100%; }
+
+  .nav-cta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .nav-phone {
+    color: var(--white);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+  }
+  .nav-phone:hover { color: var(--orange); }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 6px;
+  }
+  .hamburger span {
+    width: 26px;
+    height: 2.5px;
+    background: var(--white);
+    border-radius: 2px;
+    transition: var(--transition);
+  }
+  .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    padding: 180px 0 120px;
+    background: linear-gradient(135deg, var(--dark-blue) 0%, #0a1f3a 100%);
+    color: var(--white);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(232, 117, 26, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(232, 117, 26, 0.15);
+    border: 1px solid rgba(232, 117, 26, 0.2);
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--orange-light);
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: 3.4rem;
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+  }
+  .hero h1 .highlight { color: var(--orange); }
+
+  .hero .tagline {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 32px;
+    font-weight: 400;
+  }
+
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+
+  .hero-rating {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .stars { color: #FBBF24; font-size: 1.1rem; letter-spacing: 2px; }
+  .hero-rating-text { font-size: 0.9rem; color: rgba(255, 255, 255, 0.7); }
+  .hero-rating-text strong { color: var(--white); font-weight: 700; }
+
+  .hero-image {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  .hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+  }
+
+  .hero-float-card {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    background: var(--white);
+    color: var(--gray-800);
+    padding: 16px 22px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: var(--shadow-lg);
+  }
+  .hero-float-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--orange);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+  .hero-float-card strong { display: block; font-size: 1rem; }
+  .hero-float-card span { font-size: 0.8rem; color: var(--gray-600); }
+
+  /* ===== ABOUT ===== */
+  .about { background: var(--off-white); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-image {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+  .about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+  }
+
+  .about-points {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .about-point {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .about-point-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--dark-blue);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 0.9rem;
+  }
+  .about-point strong { display: block; color: var(--dark-blue); font-weight: 700; }
+  .about-point span { color: var(--gray-600); font-size: 0.95rem; }
+
+  /* ===== SERVICES ===== */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .service-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--orange);
+    opacity: 0;
+    transition: var(--transition);
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--orange);
+  }
+  .service-card:hover::before { opacity: 1; }
+
+  .service-icon {
+    width: 56px;
+    height: 56px;
+    background: rgba(232, 117, 26, 0.06);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+  }
+  .service-card h3 { color: var(--dark-blue); font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+  .service-card p { color: var(--gray-600); font-size: 0.9rem; line-height: 1.6; }
+
+  /* ===== AREAS ===== */
+  .areas {
+    background: var(--dark-blue);
+    color: var(--white);
+  }
+  .areas .section-title { color: var(--white); }
+  .areas .section-desc { color: rgba(255, 255, 255, 0.65); }
+
+  .areas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .area-pill {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition);
+  }
+  .area-pill:hover {
+    background: rgba(232, 117, 26, 0.12);
+    border-color: rgba(232, 117, 26, 0.2);
+  }
+  .area-pill .pin { color: var(--orange); font-size: 1.1rem; }
+
+  /* ===== WHY US ===== */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  .why-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 32px 24px;
+    text-align: center;
+    transition: var(--transition);
+  }
+  .why-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--orange);
+  }
+  .why-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(232, 117, 26, 0.06);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto 16px;
+  }
+  .why-card h3 { color: var(--dark-blue); font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+  .why-card p { color: var(--gray-600); font-size: 0.9rem; }
+
+  /* ===== CTA BANNER ===== */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--orange), #d1650f);
+    color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 48px 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .cta-banner h2 { font-size: 1.8rem; font-weight: 800; color: var(--white); margin-bottom: 6px; }
+  .cta-banner p { color: rgba(255, 255, 255, 0.85); font-size: 1rem; }
+  .cta-banner .btn-white {
+    background: var(--white);
+    color: var(--orange);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+  .cta-banner .btn-white:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+  }
+
+  /* ===== CONTACT ===== */
+  .contact { background: var(--off-white); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 50px;
+  }
+
+  .contact-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--gray-200);
+  }
+  .contact-card h3 { color: var(--dark-blue); font-size: 1.3rem; font-weight: 700; margin-bottom: 24px; }
+
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 22px;
+  }
+  .contact-item .ci-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(232, 117, 26, 0.06);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--orange);
+    font-size: 1.1rem;
+  }
+  .contact-item strong { display: block; font-weight: 600; color: var(--dark-blue); font-size: 0.9rem; }
+  .contact-item span, .contact-item a { color: var(--gray-600); font-size: 0.95rem; }
+
+  .map-embed {
+    margin-top: 24px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+  }
+  .map-embed iframe {
+    width: 100%;
+    height: 200px;
+    border: 0;
+    display: block;
+  }
+
+  .contact-form .form-group { margin-bottom: 18px; }
+  .contact-form label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--dark-blue);
+    margin-bottom: 5px;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1.5px solid var(--gray-200);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: var(--transition);
+    background: var(--white);
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--orange);
+    box-shadow: 0 0 0 4px rgba(232, 117, 26, 0.06);
+  }
+  .contact-form textarea { resize: vertical; min-height: 110px; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--dark-blue);
+    color: rgba(255, 255, 255, 0.65);
+    padding: 64px 0 24px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    margin-bottom: 24px;
+  }
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+  }
+  .footer-logo span { color: var(--orange); }
+  footer h4 { color: var(--white); font-weight: 600; font-size: 1rem; margin-bottom: 16px; }
+  footer p { font-size: 0.9rem; line-height: 1.7; max-width: 360px; margin-bottom: 8px; }
+  footer ul li { margin-bottom: 10px; font-size: 0.9rem; }
+  footer ul li a:hover { color: var(--orange); }
+  .footer-bottom {
+    text-align: center;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.35);
+  }
+
+  /* ===== FLOATING BUTTONS ===== */
+  .float-btns {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .float-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--white);
+    box-shadow: var(--shadow-lg);
+    transition: var(--transition);
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+  }
+  .float-btn:hover { transform: scale(1.08); }
+  .float-btn.whatsapp { background: #25D366; }
+  .float-btn.call { background: var(--orange); }
+
+  /* ===== TOAST ===== */
+  .toast {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    background: var(--dark-blue);
+    color: var(--white);
+    padding: 16px 32px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s ease;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-image { order: -1; }
+    .hero { padding: 140px 0 80px; }
+    .hero h1 { font-size: 2.6rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-image { order: -1; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .areas-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 768px) {
+    nav, .nav-phone span { display: none; }
+    .hamburger { display: flex; }
+    .nav-wrap { position: relative; }
+    nav.open {
+      display: flex;
+      position: absolute;
+      top: 64px;
+      left: 0;
+      right: 0;
+      background: var(--dark-blue);
+      flex-direction: column;
+      padding: 20px 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: var(--shadow-md);
+    }
+    nav.open ul { flex-direction: column; gap: 0; }
+    nav.open ul li { border-bottom: 1px solid rgba(255, 255, 255, 0.04); }
+    nav.open ul li a { display: block; padding: 14px 0; }
+
+    .hero { padding: 120px 0 60px; }
+    .hero h1 { font-size: 2rem; }
+    .hero .tagline { font-size: 1rem; }
+    .hero-btns { flex-direction: column; }
+    .hero-btns .btn { width: 100%; justify-content: center; }
+    .hero-image img { height: 260px; }
+    .hero-float-card { bottom: 16px; left: 16px; padding: 12px 16px; }
+    .hero-float-card strong { font-size: 0.9rem; }
+
+    section { padding: 64px 0; }
+    .section-title { font-size: 1.8rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .areas-grid { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+
+    .cta-banner { padding: 32px 24px; flex-direction: column; text-align: center; }
+    .cta-banner h2 { font-size: 1.4rem; }
+
+    .contact-card { padding: 28px; }
+    .float-btns { right: 16px; bottom: 16px; }
+    .float-btn { width: 48px; height: 48px; font-size: 1.2rem; }
+  }
+
+  @media (max-width: 480px) {
+    .hero h1 { font-size: 1.7rem; }
+    .hero-image img { height: 200px; }
+    .hero-float-card { display: none; }
+    .about-image img { height: 240px; }
+    .container { padding: 0 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="nav-wrap">
+    <a href="#home" class="logo">
+      <span class="logo-icon">🔧</span>
+      Eddie <span>Mobile Mechanic</span>
+    </a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+447540857466" class="nav-phone">
+        📞 <span>+44 7540 857466</span>
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-badge">⭐ Trusted London Mobile Mechanic</div>
+      <h1>Eddie <span class="highlight">Mobile Mechanic</span></h1>
+      <p class="tagline">Professional mobile car repair — we come to you</p>
+      <div class="hero-btns">
+        <a href="tel:+447540857466" class="btn btn-primary">📞 Call Now</a>
+        <a href="#contact" class="btn btn-ghost">🛠️ Book a Repair</a>
+      </div>
+      <div class="hero-rating">
+        <span class="stars">★★★★★</span>
+        <span class="hero-rating-text"><strong>4.9/5</strong> from 232 Google reviews</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1632823469850-1b7b1e8b7e70?auto=format&fit=crop&w=900&q=80" alt="Mobile mechanic repairing a car engine" loading="lazy" />
+      <div class="hero-float-card">
+        <div class="hero-float-icon">✔️</div>
+        <div>
+          <strong>232+ Jobs Done</strong>
+          <span>Across London</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Mechanic working on a car" loading="lazy" />
+    </div>
+    <div>
+      <span class="tag">About Us</span>
+      <h2 class="section-title">London's Trusted Mobile Mechanic</h2>
+      <p style="font-size:1.05rem; color: var(--gray-600); margin-bottom:20px;">
+        Eddie Mobile Mechanic is a professional mobile car repair service serving London and the surrounding areas.
+        We bring the garage to you — whether you're at home, at work, or stuck at the roadside.
+      </p>
+      <p style="color:var(--gray-600); margin-bottom:12px;">
+        Our reliable, honest approach has earned the trust of 232+ customers and a 4.9/5 rating.
+      </p>
+      <div class="about-points">
+        <div class="about-point">
+          <div class="about-point-icon">📍</div>
+          <div>
+            <strong>We Come to Your Location</strong>
+            <span>Home, work, or roadside — no need to visit a garage.</span>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon">🤝</div>
+          <div>
+            <strong>Reliable &amp; Honest</strong>
+            <span>Transparent pricing and straightforward advice, every time.</span>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon">⭐</div>
+          <div>
+            <strong>Trusted by 232+ Customers</strong>
+            <span>Consistently rated 4.9/5 on Google Reviews.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="container">
+    <div class="center">
+      <span class="tag">Our Services</span>
+      <h2 class="section-title">What We Offer</h2>
+      <p class="section-desc">Full-service mobile car repair, brought directly to your doorstep by an experienced mechanic.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🚗</div>
+        <h3>Car Servicing</h3>
+        <p>Routine maintenance and full car servicing carried out at your location to keep your vehicle running smoothly.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📋</div>
+        <h3>MOT Repairs</h3>
+        <p>Fast, reliable MOT failure repairs to get your car back on the road and roadworthy in no time.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛑</div>
+        <h3>Brake Repairs</h3>
+        <p>Brake pad, disc, and full brake system repairs for safe, confident stopping power.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚙️</div>
+        <h3>Clutch Repairs</h3>
+        <p>Expert clutch diagnosis and replacement to restore smooth gear changes and driving comfort.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔍</div>
+        <h3>Engine Diagnostics</h3>
+        <p>Accurate computerised engine diagnostics to pinpoint issues quickly and avoid guesswork.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Electrical Faults</h3>
+        <p>Diagnosis and repair of electrical faults, from battery issues to wiring and sensor problems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICE AREAS ===== -->
+<section class="areas" id="areas">
+  <div class="container">
+    <div class="center">
+      <span class="tag" style="color: var(--orange); background: rgba(232,117,26,0.12);">Service Areas</span>
+      <h2 class="section-title">Where We Work</h2>
+      <p class="section-desc">We provide mobile mechanic services across London and the surrounding areas.</p>
+    </div>
+    <div class="areas-grid">
+      <div class="area-pill"><span class="pin">📍</span> Edmonton</div>
+      <div class="area-pill"><span class="pin">📍</span> Enfield</div>
+      <div class="area-pill"><span class="pin">📍</span> Tottenham</div>
+      <div class="area-pill"><span class="pin">📍</span> Walthamstow</div>
+      <div class="area-pill"><span class="pin">📍</span> Wood Green</div>
+      <div class="area-pill"><span class="pin">📍</span> Surrounding London Areas</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section id="why-us">
+  <div class="container">
+    <div class="center">
+      <span class="tag">Why Choose Us</span>
+      <h2 class="section-title">Built on Trust &amp; Reliability</h2>
+      <p class="section-desc">Here's why hundreds of London drivers choose Eddie Mobile Mechanic.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🚐</div>
+        <h3>Mobile Service</h3>
+        <p>We come to you — no towing, no hassle.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⭐</div>
+        <h3>4.9/5 Rating</h3>
+        <p>Consistently excellent Google reviews.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">😊</div>
+        <h3>232+ Happy Customers</h3>
+        <p>A growing base of satisfied, repeat clients.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💷</div>
+        <h3>Competitive Pricing</h3>
+        <p>Honest, upfront quotes with no hidden fees.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section style="padding: 0 28px 100px;">
+  <div class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>Need a mobile mechanic?</h2>
+        <p>We come to you — call now or book online.</p>
+      </div>
+      <a href="tel:+447540857466" class="btn btn-white">📞 Call +44 7540 857466</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="center">
+      <span class="tag">Get In Touch</span>
+      <h2 class="section-title">Book Your Repair Today</h2>
+      <p class="section-desc">Fill in the form or call us directly — we'll come straight to you.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-card">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+447540857466">+44 7540 857466</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>285 Fore St, London N9 0PD</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">⭐</div>
+            <div>
+              <strong>Rating</strong>
+              <span>4.9/5 from 232 Google reviews</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🕒</div>
+            <div>
+              <strong>Availability</strong>
+              <span>We come to you — home, work, or roadside</span>
+            </div>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1578.999999999999!2d-0.0632561!3d51.6186607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761d64aa5f8e5f%3A0xc8b37e8047b8dab2!2sEddie%20Mobile%20Mechanic!5e0!3m2!1sen!2sng!4v1699999999999"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Eddie Mobile Mechanic Location Map">
+            </iframe>
+          </div>
+        </div>
+      </div>
+      <div>
+        <form class="contact-card" id="bookingForm">
+          <h3>Request a Callback</h3>
+          <p style="color: var(--gray-600); font-size: 0.95rem; margin-bottom: 24px;">Tell us what you need — we'll confirm your booking on WhatsApp.</p>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="07xxx xxxxxx" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">What do you need help with?</label>
+            <textarea id="message" name="message" placeholder="e.g. MOT repair, brake noise, engine warning light..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">📲 Send via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">🔧 Eddie <span>Mobile Mechanic</span></div>
+        <p>Professional mobile mechanic serving London and surrounding areas. We come to you — home, work, or roadside.</p>
+        <p style="color: var(--orange-light); font-weight: 500;">⭐ 4.9/5 from 232 Google reviews</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📞 <a href="tel:+447540857466">+44 7540 857466</a></li>
+          <li>📍 285 Fore St, London N9 0PD</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Areas</h4>
+        <ul>
+          <li>Edmonton</li>
+          <li>Enfield</li>
+          <li>Tottenham</li>
+          <li>Walthamstow</li>
+          <li>Wood Green &amp; surrounding areas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Eddie Mobile Mechanic. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="float-btns">
+  <a href="https://wa.me/447540857466?text=Hi%20Eddie%2C%20I%27d%20like%20to%20book%20a%20mobile%20mechanic%20repair." class="float-btn whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+  <a href="tel:+447540857466" class="float-btn call" aria-label="Call Eddie Mobile Mechanic">📞</a>
+</div>
+
+<div class="toast" id="toast">Redirecting you to WhatsApp...</div>
+
+<script>
+  // ===== Set current year =====
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ===== Hamburger menu toggle =====
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const mainNav = document.getElementById('mainNav');
+
+  hamburgerBtn.addEventListener('click', function() {
+    mainNav.classList.toggle('open');
+    this.classList.toggle('active');
+  });
+
+  document.querySelectorAll('#mainNav a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      mainNav.classList.remove('open');
+      hamburgerBtn.classList.remove('active');
+    });
+  });
+
+  // ===== Booking form -> WhatsApp =====
+  const bookingForm = document.getElementById('bookingForm');
+  const toast = document.getElementById('toast');
+
+  bookingForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    const whatsappNumber = '447540857466';
+    let text = 'Hi Eddie, I\'d like to book a repair.%0A%0A';
+    text += '*Name:* ' + name + '%0A';
+    text += '*Phone:* ' + phone + '%0A';
+    if (email) { text += '*Email:* ' + email + '%0A'; }
+    text += '*Details:* ' + message;
+
+    const waUrl = 'https://wa.me/' + whatsappNumber + '?text=' + text;
+
+    toast.classList.add('show');
+    setTimeout(function() {
+      window.open(waUrl, '_blank');
+      toast.classList.remove('show');
+      bookingForm.reset();
+    }, 800);
+  });
+
+  // ===== Header shadow on scroll =====
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 20) {
+      header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.12)';
+    } else {
+      header.style.boxShadow = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>
